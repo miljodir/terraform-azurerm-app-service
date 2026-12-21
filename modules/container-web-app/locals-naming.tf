@@ -1,6 +1,4 @@
 locals {
-  # Naming locals/constants
-  name_prefix = lower(var.name_prefix)
   name_suffix = lower(var.name_suffix)
 
   app_service_name  = coalesce(var.app_service_custom_name, data.azurecaf_name.app_service_web.result)
