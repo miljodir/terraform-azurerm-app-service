@@ -14,12 +14,6 @@ variable "location" {
   default     = "norwayeast"
 }
 
-variable "location_short" {
-  description = "Short string for Azure location."
-  type        = string
-  default     = "ne1"
-}
-
 variable "unique" {
   description = "Unique string to ensure uniqueness of resources."
   type        = string
@@ -322,8 +316,3 @@ variable "skip_identity_role_assignments" {
   default     = false
 }
 
-variable "privatedns_resource_group_name" {
-  description = "Name of the resource group where the private dns records are located."
-  type        = string
-  default     = "p-dns-pri"
-}
